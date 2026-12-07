@@ -1,0 +1,26 @@
+{
+  "id": "/bowl-bar-ns/kuhinja",
+  "name": "Bowl Bar · Kuhinja",
+  "short_name": "Kuhinja",
+  "description": "Portal za kuhinju — Bowl Bar",
+  "lang": "sr",
+  "start_url": "/bowl-bar-ns/kuhinja",
+  "scope": "/bowl-bar-ns/kuhinja",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#111D20",
+  "background_color": "#111D20",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

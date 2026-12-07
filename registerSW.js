@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/bowl-bar-ns/sw.js', { scope: '/bowl-bar-ns/' })})}
